@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lays Branding</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background-color: #fff7cc;
+            color: #333;
+        }
+
+        header {
+            background: #ffd400;
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #e4002b;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px 40px;
+            background: linear-gradient(to right, #ffd400, #ffec80);
+        }
+
+        .hero-text {
+            max-width: 50%;
+        }
+
+        .hero-text h2 {
+            font-size: 48px;
+            color: #e4002b;
+            margin-bottom: 20px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .hero-text button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border: none;
+            background-color: #e4002b;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        .hero img {
+            width: 300px;
+        }
+
+        .products {
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .products h2 {
+            font-size: 36px;
+            margin-bottom: 40px;
+            color: #e4002b;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .product-card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .product-card img {
+            width: 120px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #e4002b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>LAYS</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Flavors</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-text">
+        <h2>Betcha Can’t Eat Just One</h2>
+        <p>Enjoy the crispy, golden taste of Lays chips made from the finest potatoes.</p>
+        <button>Explore Flavors</button>
+    </div>
+    <img src="https://upload.wikimedia.org/wikipedia/en/1/19/Lay%27s_logo.svg" alt="Lays">
+</section>
+
+<section class="products">
+    <h2>Our Popular Flavors</h2>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://i.imgur.com/4QfKuz1.png" alt="Classic">
+            <h3>Classic</h3>
+            <p>Original salted crunch.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.imgur.com/GQK6Blt.png" alt="BBQ">
+            <h3>BBQ</h3>
+            <p>Smoky & bold flavor.</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://i.imgur.com/0Z8Yp0N.png" alt="Cheese">
+            <h3>Cheese</h3>
+            <p>Cheesy deliciousness.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Lays Branding Concept | Designed by Honey Shah Productions</p>
+</footer>
+
+</body>
+</html>
